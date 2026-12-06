@@ -1,0 +1,11 @@
+VCD info: dumpfile tb_ram.vcd opened for output.
+T1 full write/read-back of 1024 words done
+T2 boundary addresses done
+T3 1000 random back-to-back ops done
+T4 enable gating done
+T5 read-during-write (old data) done
+T6 dual-port simultaneous read/write done
+------------------------------------------
+PASS: 2542 checks, 0 errors
+------------------------------------------
+tb/tb_ram.v:97: $finish called at 51060000 (1ps)
